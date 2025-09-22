@@ -30,6 +30,7 @@ background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1
     background: none;
     border: none;
     font-weight: bold;
+    cursor: pointer;
 }
 .counter_data{
     font-size: 100px;
@@ -37,3 +38,4 @@ background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1
     font-weight: bold;
 
 }
+
